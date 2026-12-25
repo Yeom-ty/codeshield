@@ -1,0 +1,27 @@
+{
+  "additional_files": {
+    "README.md": "8ed150eef0a4ed8c0d10afe8c17e972a0fad0fad16af5619b8a646f0e5744225",
+    "LICENSE": "cead3c578f9884c5033bee6232969dd0507e12bdd6619ef75f8c9d4ef4f874f9",
+    "smoke_owned.py": "a43999baa1b696cf84a3c01deb83e8059857f2fcbe2fff6567e8c150ef99533b"
+  },
+  "distribution": "source release v0.1",
+  "excluded": "all nested evidence, logs, examples, signatures, credentials, generated bundles, private metadata and repository history",
+  "license_status": "MIT",
+  "schema": "guard-source-release-v0.1",
+  "source_candidate_sha256": "0a16346c93c3c88f71f987dd0a1902fcf3e6bf0999da56608ea5271370e5b6ef",
+  "source_files": {
+    "__main__.py": "7da8ac33a477f0a61d52a283e2f599391869f5f2ac73d6baf5ec01ad27a0f1a5",
+    "batch_snapshot.py": "17ecece310e1e7688daaed78dd0aad00395c5b8fe114ac45b6f669f2b5c731ad",
+    "changed_scope.py": "f71e01e57643be9750da2de7fb05350a707de4e3286b3d34d1693e9e2712a93f",
+    "commit_export.py": "9ec0040d6604d0835e0cfe39728c8c6823e8516a51416c8a25848430efa55567",
+    "commit_receipt.py": "fe31b27094731095bd7effcedc8ef220d8a4ca7128d3d75351ac28f602eaa928",
+    "content_preview.py": "c4a9995bf9257123dd2b4836c4354ee87718691c3c03d99f6d4266e368961280",
+    "draft_scope.py": "a925edc7622ad5ef35f3f7efe1ee0cd65fd6638bfb1b1797315c9dbb3e792006",
+    "local_commit_server.py": "9f68bdb22e723ee7c74072287a113e6952ccfdc7b6fb650b3656d5cccb4f0d07",
+    "normal_paths.py": "762c9e33cb9ab77df226af10e6fd98564dfca79e16fdbd9f2006ad9c19f1319b",
+    "review_blob_bundle.py": "163f604069d8644902823f9f3293143620ef9a0b9aa8c7dfc1276e8afaeb1330",
+    "review_checklist.py": "db45f4fb154601b6abf5b3cd8f70a49cbbd1f010010d7677766905fb4f699d46",
+    "review_packet.py": "3b63a3b1e72ec3c27c83a8cf01fb3a518c22f756e995556d9892212a28a020c7",
+    "signed_scope.py": "af87358f951fc891521528fbf434f208073f19a08d7f2b03a76357648200c0c5"
+  }
+}
